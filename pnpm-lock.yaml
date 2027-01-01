@@ -45,8 +45,8 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(react@19.3.1)
       resend:
-        specifier: ^6.38.1
-        version: 6.38.1
+        specifier: ^6.51.2
+        version: 6.51.2
       sonner:
         specifier: ^2.0.6
         version: 2.0.8(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3654,8 +3654,8 @@ packages:
   require-package-name@2.0.1:
     resolution: {integrity: sha512-uuoJ1hU/k6M0779t3VMVIYpb2VMJk05cehCaABFhXaibcbvfgR8wKiozLjVFSzJPmQMRqIcO0HMyTFqfV09V6Q==}
 
-  resend@6.38.1:
-    resolution: {integrity: sha512-166POyY8qTbxQQwYXQJ6hx7y1vnL51iB9WW76Xe1/bJsW03lCOWYW3eJW7nNlfvWM5ohI3WtUHnqO3rofiO8Lw==}
+  resend@6.51.2:
+    resolution: {integrity: sha512-SG+QU7OrPSetQ+4IdL37cfn9wKC9XZeZvudV7cAcBopzZEvG1d/1lOigvcTyPuRROY4o7fqrXssi778D1+eu/w==}
     engines: {node: '>=20'}
     peerDependencies:
       '@react-email/render': '*'
@@ -3980,9 +3980,6 @@ packages:
     resolution: {integrity: sha512-XyGQrFmNQ5O/IoKm556ftwKsBg11TIb301MB5dWNicziQBEs2g3gtOYIf7pFiLa0zI2gUwhtCjv9fmjnxKZ1Cg==}
     peerDependencies:
       three: '>=0.128.0'
-
-  three@0.186.1:
-    resolution: {integrity: sha512-blFeqb49wRCSGUGj7gtpfnSGHy2lwDk94RhUmS1c/hTby70kvChbWpkJ4Pm1390LqzzvTmzgXKHPEafJwCb8jA==}
 
   three@0.187.0:
     resolution: {integrity: sha512-Qiu7R+Cmh8CstZsY1uJOSWnVlfo7ZtNLV7mF8Jltk3LB3AtDu9cRZlcnRKkAk8Y4z6KKw35z7Y7Urd7jWY8etA==}
@@ -6964,9 +6961,9 @@ snapshots:
       '@tweenjs/tween.js': 25.0.0
       accessor-fn: 1.5.3
       kapsule: 1.16.3
-      three: 0.186.1
-      three-globe: 2.45.6(three@0.186.1)
-      three-render-objects: 1.44.1(three@0.186.1)
+      three: 0.187.0
+      three-globe: 2.45.6(three@0.187.0)
+      three-render-objects: 1.44.1(three@0.187.0)
     transitivePeerDependencies:
       - preact-render-to-string
 
@@ -7956,7 +7953,7 @@ snapshots:
 
   require-package-name@2.0.1: {}
 
-  resend@6.38.1:
+  resend@6.51.2:
     dependencies:
       postal-mime: 2.7.6
       standardwebhooks: 1.1.1
@@ -8328,7 +8325,7 @@ snapshots:
 
   text-hex@1.0.0: {}
 
-  three-conic-polygon-geometry@2.1.5(three@0.186.1):
+  three-conic-polygon-geometry@2.1.5(three@0.187.0):
     dependencies:
       '@turf/boolean-point-in-polygon': 7.4.0
       d3-array: 3.2.5
@@ -8337,16 +8334,16 @@ snapshots:
       d3-scale: 4.0.3
       delaunator: 5.1.0
       earcut: 3.2.4
-      three: 0.186.1
+      three: 0.187.0
 
-  three-geojson-geometry@2.1.2(three@0.186.1):
+  three-geojson-geometry@2.1.2(three@0.187.0):
     dependencies:
       d3-geo: 3.1.2
       d3-interpolate: 3.0.2
       earcut: 3.2.4
-      three: 0.186.1
+      three: 0.187.0
 
-  three-globe@2.45.6(three@0.186.1):
+  three-globe@2.45.6(three@0.187.0):
     dependencies:
       '@tweenjs/tween.js': 25.0.0
       accessor-fn: 1.5.3
@@ -8361,33 +8358,33 @@ snapshots:
       h3-js: 4.5.0
       index-array-by: 1.4.2
       kapsule: 1.16.3
-      three: 0.186.1
-      three-conic-polygon-geometry: 2.1.5(three@0.186.1)
-      three-geojson-geometry: 2.1.2(three@0.186.1)
-      three-slippy-map-globe: 1.0.6(three@0.186.1)
+      three: 0.187.0
+      three-conic-polygon-geometry: 2.1.5(three@0.187.0)
+      three-geojson-geometry: 2.1.2(three@0.187.0)
+      three-slippy-map-globe: 1.0.6(three@0.187.0)
       tinycolor2: 1.6.0
 
   three-mesh-bvh@0.8.3(three@0.187.0):
     dependencies:
       three: 0.187.0
 
-  three-render-objects@1.44.1(three@0.186.1):
+  three-render-objects@1.44.1(three@0.187.0):
     dependencies:
       '@tweenjs/tween.js': 25.0.0
       accessor-fn: 1.5.3
       float-tooltip: 1.8.0
       kapsule: 1.16.3
       polished: 4.3.1
-      three: 0.186.1
+      three: 0.187.0
     transitivePeerDependencies:
       - preact-render-to-string
 
-  three-slippy-map-globe@1.0.6(three@0.186.1):
+  three-slippy-map-globe@1.0.6(three@0.187.0):
     dependencies:
       d3-geo: 3.1.2
       d3-octree: 1.1.0
       d3-scale: 4.0.3
-      three: 0.186.1
+      three: 0.187.0
 
   three-stdlib@2.36.1(three@0.187.0):
     dependencies:
@@ -8398,8 +8395,6 @@ snapshots:
       fflate: 0.6.11
       potpack: 1.0.2
       three: 0.187.0
-
-  three@0.186.1: {}
 
   three@0.187.0: {}
 
